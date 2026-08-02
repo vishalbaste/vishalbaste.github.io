@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <g transform="translate(100, 105)">
+    <polygon points="0,50 -55,10 -35,-45 -20,10" fill="#FC6D26"/>
+    <polygon points="0,50 55,10 35,-45 20,10" fill="#FC6D26"/>
+    <polygon points="-35,-45 -20,10 -55,10" fill="#E24329"/>
+    <polygon points="35,-45 20,10 55,10" fill="#E24329"/>
+    <polygon points="-20,10 20,10 0,50" fill="#FCA326"/>
+  </g>
+  <text x="100" y="185" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#554488" text-anchor="middle">GitLab</text>
+</svg>
