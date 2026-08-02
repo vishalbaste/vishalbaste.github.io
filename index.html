@@ -4,12 +4,13 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vishal Baste | Software Engineer — Full Stack, Cloud & DevOps</title>
-    <meta name="description" content="Vishal Baste — Software Engineer with 4.5+ years of experience in full stack development (PHP, Laravel, Node.js, React), cloud infrastructure (AWS, DigitalOcean), and DevOps (GitLab CI/CD, Linux, Nginx).">
+    <title>Vishal Baste | Software Engineer &mdash; Full Stack, Cloud &amp; DevOps</title>
+    <meta name="description" content="Vishal Baste &mdash; Software Engineer with 4.5+ years of experience in full stack development (PHP, Laravel, Node.js, React), cloud infrastructure (AWS, DigitalOcean), and DevOps (GitLab CI/CD, Linux, Nginx).">
     <meta name="keywords" content="Vishal Baste, Software Engineer, Full Stack Developer, PHP, Laravel, Node.js, React, AWS, DevOps, MCA">
     <meta name="author" content="Vishal Baste">
     <link rel="stylesheet" href="/assets/css/style.css">
     <link rel="stylesheet" href="/assets/css/meadia.css">
+    <link rel="stylesheet" href="/assets/css/design.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
     <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
 </head>
@@ -22,7 +23,10 @@
         </div>
         <nav id="nav" class="container">
             <div class="logo">
-                <a href="/"><img src="/images/logo.svg" alt="Vishal Baste - Software Engineer" title="Vishal Baste - Software Engineer" height="60px"></a>
+                <a href="/">
+                    <img class="logo-light" src="/images/logo.svg" alt="Vishal Baste - Software Engineer" title="Vishal Baste - Software Engineer" height="60">
+                    <img class="logo-dark" src="/images/logo-dark.svg" alt="Vishal Baste - Software Engineer" title="Vishal Baste - Software Engineer" height="60">
+                </a>
             </div>
             <div class="menu">
                 <ul>
@@ -37,36 +41,31 @@
                 </ul>
             </div>
             <div class="menuIcon">
-                <img src="/images/ligth.svg" height="30px"/>
-                <span class="menuopen">
-                    <div></div>
-                    <div></div>
-                    <div></div>
-                </span>
+                <img src="/images/ligth.svg" height="30" alt="menu">
+                <span class="menuopen"><div></div><div></div><div></div></span>
             </div>
         </nav>
     </header>
+
     <div class="dark-mode-btn">
         <img src="/images/dark.svg" alt="Dark Mode">
         <p>Light Mode</p>
         <input type="checkbox" id="darkCheck">
         <div class="dark"></div>
     </div>
+
     <main>
+        <!-- HOME -->
         <div id="Home">
             <div>
                 <img src="/images/code.png" alt="Code">
                 <h2>Hi, I'm <span style="color: rgb(254, 19, 85);">Vishal</span>!</h2>
-                <h2>Full Stack Software Engineer with 4.5+ years</h2>
+                <h2>Full Stack Software Engineer</h2>
                 <h2>building web apps end to end &mdash;</h2>
                 <h2>from code to cloud.</h2>
                 <div class="buttons">
-                    <button>
-                        <a href="#Contact"><i class="fa fa-mouse-pointer" aria-hidden="true"></i>Hire Me</a>
-                    </button>
-                    <button>
-                        <a href="/assets/pdf/Vishal_baste_resume.pdf" target="_blank"><i class="fa fa-download" aria-hidden="true"></i>Resume</a>
-                    </button>
+                    <button><a href="#Contact"><i class="fa fa-mouse-pointer"></i>Hire Me</a></button>
+                    <button><a href="/assets/pdf/Vishal_baste_resume.pdf" target="_blank"><i class="fa fa-download"></i>Resume</a></button>
                 </div>
             </div>
             <div>
@@ -74,442 +73,377 @@
             </div>
         </div>
 
+        <!-- ABOUT -->
         <div id="About">
-            <div class="heading">
-                <h2>About Me</h2>
-            </div>
+            <div class="heading"><h2>About Me</h2></div>
             <div class="about_row">
                 <div class="profileImg">
                     <img src="/images/vishal_baste.jpg" alt="Vishal Baste">
                 </div>
                 <div class="introduction">
-                    <p>Hi, I'm Vishal &mdash; a Full Stack Software Engineer with 4.5+ years of experience designing, building, and deploying scalable web applications end to end.</p>
-                    <p>My work spans development, architecture, and DevOps. I like owning a system from the first line of code to the server it runs on &mdash; writing the backend, building the frontend, setting up the infrastructure, and keeping it healthy in production.</p>
-                    <p>I hold a Master of Computer Applications (MCA) from Dr. D. Y. Patil School of MCA, Pune (2025), completed while working full-time. I'm currently a Software Engineer at Progenesis IVF Pvt Ltd, where I lead a development team, own cloud infrastructure, and ship business-critical systems.</p>
-                    <p>My core stack: PHP (Laravel, CodeIgniter), Node.js, JavaScript (ES6), React.js, MySQL, MongoDB, AWS, DigitalOcean, Linux, Nginx, GitLab CI/CD, and Python. I've also worked with self-hosted LLMs (Ollama, Llama 3.1) for automation and AI-driven features.</p>
-                    <p>I care about writing clean, maintainable code, optimizing performance and cost, and automating whatever shouldn't be done by hand. Always learning, always building.</p>
+                    <p>Hi, I'm Vishal &mdash; a Full Stack Software Engineer.</p>
+                    <p>I have 4.5+ years of experience building web applications from the ground up. I've never been the kind of developer who stops at writing code &mdash; over the years my work has naturally grown into architecture, cloud infrastructure, and DevOps, because I like owning a system end to end and understanding why it behaves the way it does in production.</p>
+                    <p>Day to day, I design and develop scalable web applications, build REST APIs, and manage the databases behind them. I handle the deployment side myself &mdash; setting up servers, configuring CI/CD pipelines, and maintaining separate dev, QA, UAT, and production environments. A big part of my work is finding what's slow, expensive, or manual and fixing it: I've cut cloud infrastructure costs by 30&ndash;35% through instance optimization while improving performance, and replaced repetitive manual processes with automation that saved hundreds of hours.</p>
+                    <p>Alongside development, I lead a small team, review code, mentor junior developers, and take part in hiring. I hold an MCA (2025), which I completed while working full-time. I'm always curious about new technology and enjoy learning things that make systems faster, cheaper, or simpler.</p>
+                    <p>Feel free to reach out &mdash; happy to talk about full-stack development, cloud, and DevOps.</p>
+
+                    <div class="quick-facts">
+                        <div class="fact"><div class="num">4.5+</div><div class="lbl">Years Experience</div></div>
+                        <div class="fact"><div class="num">MCA</div><div class="lbl">2025 &mdash; DYP Pune</div></div>
+                        <div class="fact"><div class="num">Lead</div><div class="lbl">Dev Team</div></div>
+                        <div class="fact"><div class="num">Cloud</div><div class="lbl">AWS &amp; DevOps</div></div>
+                    </div>
                 </div>
             </div>
         </div>
 
+        <!-- SKILLS -->
         <div id="Skills">
-            <div class="heading">
-                <h2>Skills</h2>
-            </div>
-            <div class="technology">
-                <div><img src="/images/technology/php.png" alt="PHP" title="PHP" width="100%"></div>
-                <div><img src="/images/technology/laravel.png" alt="Laravel" title="Laravel" width="100%"></div>
-                <div><img src="/images/technology/codeigniter.png" alt="CodeIgniter" title="CodeIgniter" width="100%"></div>
-                <div><img src="/images/technology/nodejs.png" alt="Node.js" title="Node.js" width="100%"></div>
-                <div><img src="/images/technology/express.png" alt="Express" title="Express" width="100%"></div>
-                <div><img src="/images/technology/javascript.svg" alt="JavaScript" title="JavaScript" width="100%"></div>
-                <div><img src="/images/technology/reactjs.svg" alt="React.js" title="React.js" width="100%"></div>
-                <div><img src="/images/technology/jquery.webp" alt="jQuery" title="jQuery" width="100%"></div>
-                <div><img src="/images/technology/html-5.svg" alt="HTML5" title="HTML5"></div>
-                <div><img src="/images/technology/css3.svg" alt="CSS3" title="CSS3"></div>
-                <div><img src="/images/technology/boostrap.webp" alt="Bootstrap" title="Bootstrap"></div>
-                <div><img src="/images/technology/mysql.png" alt="MySQL" title="MySQL" width="100%"></div>
-                <div><img src="/images/technology/mongodb.svg" alt="MongoDB" title="MongoDB" width="100%"></div>
-                <div><img src="/images/technology/python.svg" alt="Python" title="Python" width="100%"></div>
-                <div><img src="/images/technology/aws.svg" alt="AWS" title="AWS" width="100%"></div>
-                <div><img src="/images/technology/digitalocean.svg" alt="DigitalOcean" title="DigitalOcean" width="100%"></div>
-                <div><img src="/images/technology/nginx.webp" alt="Nginx" title="Nginx" width="100%"></div>
-                <div><img src="/images/technology/ubantu.png" alt="Linux / Ubuntu" title="Linux / Ubuntu" width="100%"></div>
-                <div><img src="/images/technology/gitlab.svg" alt="GitLab" title="GitLab" width="100%"></div>
-                <div><img src="/images/technology/git.png" alt="Git" title="Git" width="100%"></div>
-                <div><img src="/images/technology/postman.png" alt="Postman" title="Postman" width="100%"></div>
+            <div class="heading"><h2>Skills</h2></div>
+
+            <div class="skill-groups">
+                <div class="skill-group">
+                    <h3>Backend Development</h3>
+                    <div class="tech-row">
+                        <div class="tech"><img src="/images/technology/php.png" alt="PHP" title="PHP"></div>
+                        <div class="tech"><img src="/images/technology/laravel.png" alt="Laravel" title="Laravel"></div>
+                        <div class="tech"><img src="/images/technology/codeigniter.png" alt="CodeIgniter" title="CodeIgniter"></div>
+                        <div class="tech"><img src="/images/technology/nodejs.png" alt="Node.js" title="Node.js"></div>
+                        <div class="tech"><img src="/images/technology/express.png" alt="Express" title="Express"></div>
+                        <div class="tech"><img src="/images/technology/python.svg" alt="Python" title="Python"></div>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Frontend Development</h3>
+                    <div class="tech-row">
+                        <div class="tech"><img src="/images/technology/javascript.svg" alt="JavaScript" title="JavaScript"></div>
+                        <div class="tech"><img src="/images/technology/reactjs.svg" alt="React.js" title="React.js"></div>
+                        <div class="tech"><img src="/images/technology/jquery.webp" alt="jQuery" title="jQuery"></div>
+                        <div class="tech"><img src="/images/technology/html-5.svg" alt="HTML5" title="HTML5"></div>
+                        <div class="tech"><img src="/images/technology/css3.svg" alt="CSS3" title="CSS3"></div>
+                        <div class="tech"><img src="/images/technology/boostrap.webp" alt="Bootstrap" title="Bootstrap"></div>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Databases</h3>
+                    <div class="tech-row">
+                        <div class="tech"><img src="/images/technology/mysql.png" alt="MySQL" title="MySQL"></div>
+                        <div class="tech"><img src="/images/technology/mongodb.svg" alt="MongoDB" title="MongoDB"></div>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Cloud &amp; DevOps</h3>
+                    <div class="tech-row">
+                        <div class="tech"><img src="/images/technology/aws.svg" alt="AWS" title="AWS"></div>
+                        <div class="tech"><img src="/images/technology/digitalocean.svg" alt="DigitalOcean" title="DigitalOcean"></div>
+                        <div class="tech"><img src="/images/technology/nginx.webp" alt="Nginx" title="Nginx"></div>
+                        <div class="tech"><img src="/images/technology/ubantu.png" alt="Linux / Ubuntu" title="Linux / Ubuntu"></div>
+                        <div class="tech"><img src="/images/technology/gitlab.svg" alt="GitLab" title="GitLab"></div>
+                        <div class="tech"><img src="/images/technology/git.png" alt="Git" title="Git"></div>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Tools &amp; APIs</h3>
+                    <div class="tech-row">
+                        <div class="tech"><img src="/images/technology/postman.png" alt="Postman" title="Postman"></div>
+                    </div>
+                </div>
             </div>
         </div>
 
+        <!-- EXPERIENCE -->
         <div id="experience">
-            <div class="heading">
-                <h2>Experience</h2>
-            </div>
-            <div class="projects_row">
-                <div class="card">
-                    <div class="description">
-                        <div class="projects_heading">
-                            <h2>Software Engineer</h2>
-                        </div>
-                        <p><strong>Progenesis IVF Pvt Ltd</strong> &nbsp;|&nbsp; Nov 2022 &ndash; Present</p>
-                        <p>Own end-to-end delivery of enterprise web applications used daily across multiple business locations &mdash; from requirement analysis and system architecture through development, deployment, and production support.</p>
-                        <ul style="padding-left: 20px;">
-                            <li>Architected an in-house field-force management platform with JWT-authenticated REST APIs, replacing two paid SaaS products.</li>
-                            <li>Designed a route and schedule optimization engine using K-Means clustering and Dijkstra's algorithm on a self-hosted OSRM server.</li>
-                            <li>Reduced annual cloud spend by &#8377;5&nbsp;lakh+ through Graviton migration (30&ndash;35% lower cost, 25&ndash;30% better performance) and infrastructure rightsizing.</li>
-                            <li>Built GitLab CI/CD pipelines with dev, QA, UAT, and production branching across 7+ projects.</li>
-                            <li>Deployed a self-hosted LLM (Ollama with Llama 3.1) on AWS EC2, integrated as a real-time chatbot in the main application.</li>
-                            <li>Lead the development team, conduct code reviews and machine-test evaluations, interview engineering candidates, and mentor junior developers.</li>
-                        </ul>
-                        <div class="projects_heading">
-                            <h2>Tech Stack</h2>
-                        </div>
-                        <div class="pro_lang">
-                            <ul>
-                                <li>PHP / Laravel</li>
-                                <li>Node.js</li>
-                                <li>React.js</li>
-                                <li>MySQL</li>
-                                <li>AWS</li>
-                                <li>DigitalOcean</li>
-                                <li>Linux / Nginx</li>
-                                <li>GitLab CI/CD</li>
-                                <li>Python</li>
-                                <li>Ollama LLM</li>
-                            </ul>
-                        </div>
+            <div class="heading"><h2>Experience</h2></div>
+            <div class="timeline">
+                <div class="exp-item">
+                    <div class="exp-head">
+                        <h3 class="exp-role">Software Engineer</h3>
+                        <span class="exp-date">Nov 2022 &mdash; Present</span>
+                    </div>
+                    <div class="exp-company">Progenesis IVF Pvt Ltd</div>
+                    <p class="exp-desc">Own end-to-end delivery of enterprise web applications used daily across multiple business locations &mdash; from requirement analysis and system architecture through development, deployment, and production support.</p>
+                    <ul class="exp-bullets">
+                        <li>Architected an in-house field-force management platform with JWT-authenticated REST APIs, replacing two paid SaaS products.</li>
+                        <li>Designed a route and schedule optimization engine using K-Means clustering and Dijkstra's algorithm on a self-hosted OSRM server.</li>
+                        <li>Reduced annual cloud spend by &#8377;5&nbsp;lakh+ through Graviton migration (30&ndash;35% lower cost, 25&ndash;30% better performance) and infrastructure rightsizing.</li>
+                        <li>Built GitLab CI/CD pipelines with dev, QA, UAT, and production branching across 7+ projects.</li>
+                        <li>Deployed a self-hosted LLM (Ollama with Llama 3.1) on AWS EC2, integrated as a real-time chatbot in the main application.</li>
+                        <li>Lead the development team, conduct code reviews and machine-test evaluations, interview engineering candidates, and mentor junior developers.</li>
+                    </ul>
+                    <div class="exp-stack">
+                        <span class="chip">PHP / Laravel</span>
+                        <span class="chip">Node.js</span>
+                        <span class="chip">React.js</span>
+                        <span class="chip">MySQL</span>
+                        <span class="chip">AWS</span>
+                        <span class="chip">DigitalOcean</span>
+                        <span class="chip">Linux / Nginx</span>
+                        <span class="chip">GitLab CI/CD</span>
+                        <span class="chip">Python</span>
+                        <span class="chip">Ollama LLM</span>
                     </div>
                 </div>
 
-                <div class="card">
-                    <div class="description">
-                        <div class="projects_heading">
-                            <h2>PHP Laravel Developer</h2>
-                        </div>
-                        <p><strong>PSPM Technologies Pvt Ltd</strong> &nbsp;|&nbsp; Feb 2022 &ndash; Aug 2022</p>
-                        <p>Developed and maintained the company's business website. Handled requirement gathering with clients and translated business needs into working technical solutions.</p>
-                        <ul style="padding-left: 20px;">
-                            <li>Built and shipped features using PHP, Laravel, JavaScript, jQuery, Bootstrap, and MySQL.</li>
-                            <li>Managed server-side deployments through cPanel and SSH with CDN integration for page-load performance.</li>
-                            <li>Optimized web applications for speed, scalability, and reliability.</li>
-                        </ul>
-                        <div class="projects_heading">
-                            <h2>Tech Stack</h2>
-                        </div>
-                        <div class="pro_lang">
-                            <ul>
-                                <li>PHP / Laravel</li>
-                                <li>JavaScript</li>
-                                <li>jQuery</li>
-                                <li>Bootstrap</li>
-                                <li>MySQL</li>
-                                <li>cPanel</li>
-                            </ul>
-                        </div>
+                <div class="exp-item">
+                    <div class="exp-head">
+                        <h3 class="exp-role">PHP Laravel Developer</h3>
+                        <span class="exp-date">Feb 2022 &mdash; Aug 2022</span>
+                    </div>
+                    <div class="exp-company">PSPM Technologies Pvt Ltd</div>
+                    <p class="exp-desc">Developed and maintained the company's business website. Handled requirement gathering with clients and translated business needs into working technical solutions.</p>
+                    <ul class="exp-bullets">
+                        <li>Built and shipped features using PHP, Laravel, JavaScript, jQuery, Bootstrap, and MySQL.</li>
+                        <li>Managed server-side deployments through cPanel and SSH with CDN integration for page-load performance.</li>
+                        <li>Optimized web applications for speed, scalability, and reliability.</li>
+                    </ul>
+                    <div class="exp-stack">
+                        <span class="chip">PHP / Laravel</span>
+                        <span class="chip">JavaScript</span>
+                        <span class="chip">jQuery</span>
+                        <span class="chip">Bootstrap</span>
+                        <span class="chip">MySQL</span>
+                        <span class="chip">cPanel</span>
                     </div>
                 </div>
 
-                <div class="card">
-                    <div class="description">
-                        <div class="projects_heading">
-                            <h2>Full Stack Developer</h2>
-                        </div>
-                        <p><strong>Codereach Software &amp; Education Pvt Ltd</strong> &nbsp;|&nbsp; Mar 2021 &ndash; Sep 2021</p>
-                        <p>Completed structured full-stack development training under industry mentors and progressed into production development work.</p>
-                        <ul style="padding-left: 20px;">
-                            <li>Designed and developed the company's official business website from scratch.</li>
-                            <li>Worked across HTML, CSS, JavaScript, AJAX, PHP, MySQL, Laravel, and CodeIgniter.</li>
-                        </ul>
-                        <div class="projects_heading">
-                            <h2>Tech Stack</h2>
-                        </div>
-                        <div class="pro_lang">
-                            <ul>
-                                <li>HTML / CSS</li>
-                                <li>JavaScript / AJAX</li>
-                                <li>PHP</li>
-                                <li>Laravel</li>
-                                <li>CodeIgniter</li>
-                                <li>MySQL</li>
-                            </ul>
-                        </div>
+                <div class="exp-item">
+                    <div class="exp-head">
+                        <h3 class="exp-role">Full Stack Developer</h3>
+                        <span class="exp-date">Mar 2021 &mdash; Sep 2021</span>
+                    </div>
+                    <div class="exp-company">Codereach Software &amp; Education Pvt Ltd</div>
+                    <p class="exp-desc">Completed structured full-stack development training under industry mentors and progressed into production development work.</p>
+                    <ul class="exp-bullets">
+                        <li>Designed and developed the company's official business website from scratch.</li>
+                        <li>Worked across HTML, CSS, JavaScript, AJAX, PHP, MySQL, Laravel, and CodeIgniter.</li>
+                    </ul>
+                    <div class="exp-stack">
+                        <span class="chip">HTML / CSS</span>
+                        <span class="chip">JavaScript / AJAX</span>
+                        <span class="chip">PHP</span>
+                        <span class="chip">Laravel</span>
+                        <span class="chip">CodeIgniter</span>
+                        <span class="chip">MySQL</span>
                     </div>
                 </div>
             </div>
         </div>
 
+        <!-- EDUCATION -->
         <div id="education">
-            <div class="heading">
-                <h2>Education</h2>
-            </div>
-            <div class="projects_row">
-                <div class="card">
-                    <div class="description">
-                        <div class="projects_heading">
-                            <h2>Master of Computer Applications (MCA)</h2>
-                        </div>
-                        <p><strong>Dr. D. Y. Patil School of MCA, Pune</strong></p>
-                        <p>Completed: 2025</p>
-                        <p>Focused on advanced software engineering, data structures &amp; algorithms, database systems, and system design. Completed the degree while working full-time as a Software Engineer.</p>
-                    </div>
+            <div class="heading"><h2>Education</h2></div>
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3 class="edu-degree">Master of Computer Applications</h3>
+                    <div class="edu-school">Dr. D. Y. Patil School of MCA, Pune</div>
+                    <span class="edu-year">Completed 2025</span>
+                    <p class="edu-note">Focused on advanced software engineering, data structures &amp; algorithms, database systems, and system design. Completed while working full-time as a Software Engineer.</p>
                 </div>
-                <div class="card">
-                    <div class="description">
-                        <div class="projects_heading">
-                            <h2>Bachelor of Commerce (B.Com)</h2>
-                        </div>
-                        <p><strong>K. K. Wagh College, Pimpalgaon (B)</strong></p>
-                        <p>Completed: 2022</p>
-                        <p>Undergraduate degree in Commerce, completed alongside self-taught programming and early professional development work.</p>
-                    </div>
+
+                <div class="edu-card">
+                    <div class="edu-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                    <h3 class="edu-degree">Bachelor of Commerce</h3>
+                    <div class="edu-school">K. K. Wagh College, Pimpalgaon (B)</div>
+                    <span class="edu-year">Completed 2022</span>
+                    <p class="edu-note">Undergraduate degree in Commerce, completed alongside self-taught programming and early professional development work.</p>
                 </div>
-                <div class="card">
-                    <div class="description">
-                        <div class="projects_heading">
-                            <h2>Higher Secondary (HSC)</h2>
-                        </div>
-                        <p><strong>Shri C. S. Vidyalaya, Khedgaon</strong></p>
-                        <p>Completed: 2019</p>
-                        <p>Higher secondary education with focus on core academics; foundation for a career in technology.</p>
-                    </div>
+
+                <div class="edu-card">
+                    <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+                    <h3 class="edu-degree">Higher Secondary (HSC)</h3>
+                    <div class="edu-school">Shri C. S. Vidyalaya, Khedgaon</div>
+                    <span class="edu-year">Completed 2019</span>
+                    <p class="edu-note">Higher secondary education with focus on core academics; foundation for a career in technology.</p>
                 </div>
             </div>
         </div>
 
+        <!-- PROJECTS -->
         <div id="Projects">
-            <div class="heading">
-                <h2>Projects</h2>
-            </div>
+            <div class="heading"><h2>Projects</h2></div>
             <div class="projects_row">
                 <div class="card">
-                    <div class="img">
-                        <img src="/images/projects/maharashtrasarkarinaukri.com.jpg" alt="Maharashtra Sarkari Naukri">
-                    </div>
+                    <div class="img"><img src="/images/projects/maharashtrasarkarinaukri.com.jpg" alt="Maharashtra Sarkari Naukri"></div>
                     <div class="description">
-                        <div class="projects_heading">
-                            <h2>Maharashtra Sarkari Naukri &mdash; Job Portal</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Maharashtra Sarkari Naukri</h2></div>
                         <p>A government-jobs portal built on WordPress, serving 2,500+ daily page views. Automated job postings via web scraping, multilingual content (Marathi, Hindi, English), and SEO-optimized through Google Search Console and Analytics for consistent organic visibility.</p>
-                        <div class="projects_heading">
-                            <h2>Tech Stack</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Tech Stack</h2></div>
                         <div class="pro_lang">
                             <ul>
-                                <li>PHP</li>
-                                <li>WordPress</li>
-                                <li>JavaScript</li>
-                                <li>jQuery</li>
-                                <li>Bootstrap</li>
-                                <li>MySQL</li>
-                                <li>Cloudflare CDN</li>
+                                <li>PHP</li><li>WordPress</li><li>JavaScript</li><li>jQuery</li><li>Bootstrap</li><li>MySQL</li><li>Cloudflare CDN</li>
                             </ul>
                         </div>
                         <div class="buttons">
-                            <a href="https://www.maharashtrasarkarinaukri.com/" target="_blank" rel="noopener">
-                                <button><i class='fa fa-eye'></i>Live Demo</button>
-                            </a>
+                            <a href="https://www.maharashtrasarkarinaukri.com/" target="_blank" rel="noopener"><button><i class='fa fa-eye'></i>Live Demo</button></a>
                         </div>
                     </div>
                 </div>
 
                 <div class="card">
-                    <div class="img">
-                        <img src="/images/projects/programmersquery.com.jpg" alt="Programmers Query">
-                    </div>
+                    <div class="img"><img src="/images/projects/programmersquery.com.jpg" alt="Programmers Query"></div>
                     <div class="description">
-                        <div class="projects_heading">
-                            <h2>Programmers Query &mdash; Custom CMS</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Programmers Query &mdash; Custom CMS</h2></div>
                         <p>A WordPress-style content management system built from scratch in native PHP. Features include article publishing, user and media management, SEO-friendly URL routing, dark mode, and category-wise dynamic pages &mdash; no framework, no CMS engine.</p>
-                        <div class="projects_heading">
-                            <h2>Tech Stack</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Tech Stack</h2></div>
                         <div class="pro_lang">
                             <ul>
-                                <li>PHP</li>
-                                <li>JavaScript</li>
-                                <li>jQuery</li>
-                                <li>HTML / CSS</li>
-                                <li>MySQL</li>
-                                <li>Nginx</li>
-                                <li>Ubuntu</li>
+                                <li>PHP</li><li>JavaScript</li><li>jQuery</li><li>HTML / CSS</li><li>MySQL</li><li>Nginx</li><li>Ubuntu</li>
                             </ul>
                         </div>
                         <div class="buttons">
-                            <a href="https://programmersquery.com/" target="_blank" rel="noopener">
-                                <button><i class='fa fa-eye'></i>Live Demo</button>
-                            </a>
+                            <a href="https://programmersquery.com/" target="_blank" rel="noopener"><button><i class='fa fa-eye'></i>Live Demo</button></a>
                         </div>
                     </div>
                 </div>
 
                 <div class="card">
-                    <div class="img">
-                        <img src="/images/projects/quickbankcode.in.jpg" alt="Quick Bank Code">
-                    </div>
+                    <div class="img"><img src="/images/projects/quickbankcode.in.jpg" alt="Quick Bank Code"></div>
                     <div class="description">
-                        <div class="projects_heading">
-                            <h2>Quick Bank Code &mdash; IFSC Finder</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Quick Bank Code &mdash; IFSC Finder</h2></div>
                         <p>A tool for finding NEFT-enabled bank branch IFSC codes, serving 5&nbsp;lakh+ dynamic pages. Each page includes a uniquely generated image via PHP GD Library. Built with a CDN and SEO-first architecture for fast, reliable global access.</p>
-                        <div class="projects_heading">
-                            <h2>Tech Stack</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Tech Stack</h2></div>
                         <div class="pro_lang">
                             <ul>
-                                <li>PHP</li>
-                                <li>JavaScript / AJAX</li>
-                                <li>jQuery</li>
-                                <li>MySQL</li>
-                                <li>Nginx</li>
-                                <li>Ubuntu</li>
-                                <li>Cloudflare CDN</li>
+                                <li>PHP</li><li>JavaScript / AJAX</li><li>jQuery</li><li>MySQL</li><li>Nginx</li><li>Ubuntu</li><li>Cloudflare CDN</li>
                             </ul>
                         </div>
                         <div class="buttons">
-                            <a href="https://quickbankcode.in/" target="_blank" rel="noopener">
-                                <button><i class='fa fa-eye'></i>Live Demo</button>
-                            </a>
+                            <a href="https://quickbankcode.in/" target="_blank" rel="noopener"><button><i class='fa fa-eye'></i>Live Demo</button></a>
                         </div>
                     </div>
                 </div>
 
                 <div class="card">
-                    <div class="img">
-                        <img src="/images/projects/pincodefinder.jpg" alt="Pin Code Finder">
-                    </div>
+                    <div class="img"><img src="/images/projects/pincodefinder.jpg" alt="Pin Code Finder"></div>
                     <div class="description">
-                        <div class="projects_heading">
-                            <h2>Pin Code Finder</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Pin Code Finder</h2></div>
                         <p>A comprehensive tool for locating Indian village pincodes, post offices, and dynamic Google Map location details, covering 9&nbsp;lakh+ dynamic pages. Built SEO-friendly with Google Analytics and Search Console integration, and CDN-delivered for reliability.</p>
-                        <div class="projects_heading">
-                            <h2>Tech Stack</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Tech Stack</h2></div>
                         <div class="pro_lang">
                             <ul>
-                                <li>PHP</li>
-                                <li>JavaScript</li>
-                                <li>HTML / CSS</li>
-                                <li>MySQL</li>
-                                <li>Google Maps API</li>
+                                <li>PHP</li><li>JavaScript</li><li>HTML / CSS</li><li>MySQL</li><li>Google Maps API</li>
                             </ul>
                         </div>
                         <div class="buttons">
-                            <a href="#" target="_blank" rel="noopener">
-                                <button><i class='fa fa-eye'></i>Live Demo</button>
-                            </a>
+                            <a href="#" target="_blank" rel="noopener"><button><i class='fa fa-eye'></i>Live Demo</button></a>
                         </div>
                     </div>
                 </div>
 
                 <div class="card">
-                    <div class="img">
-                        <img src="/images/projects/padale_group.com.jpg" alt="Padale Group">
-                    </div>
+                    <div class="img"><img src="/images/projects/padale_group.com.jpg" alt="Padale Group"></div>
                     <div class="description">
-                        <div class="projects_heading">
-                            <h2>Padale Group &mdash; Corporate Website</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Padale Group &mdash; Corporate Website</h2></div>
                         <p>Official corporate website for a construction company, presenting company details and completed projects. Designed for a responsive, user-friendly experience across devices, deployed on Hostinger Cloud.</p>
-                        <div class="projects_heading">
-                            <h2>Tech Stack</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Tech Stack</h2></div>
                         <div class="pro_lang">
                             <ul>
-                                <li>HTML / CSS</li>
-                                <li>JavaScript</li>
-                                <li>Bootstrap</li>
-                                <li>PHP</li>
-                                <li>Hostinger Cloud</li>
+                                <li>HTML / CSS</li><li>JavaScript</li><li>Bootstrap</li><li>PHP</li><li>Hostinger Cloud</li>
                             </ul>
                         </div>
                         <div class="buttons">
-                            <a href="https://www.padalegroup.com/" target="_blank" rel="noopener">
-                                <button><i class='fa fa-eye'></i>Live Demo</button>
-                            </a>
+                            <a href="https://www.padalegroup.com/" target="_blank" rel="noopener"><button><i class='fa fa-eye'></i>Live Demo</button></a>
                         </div>
                     </div>
                 </div>
 
                 <div class="card">
-                    <div class="img">
-                        <img src="/images/projects/speedometer.quickbankcode.in.jpg" alt="GPS Speedometer">
-                    </div>
+                    <div class="img"><img src="/images/projects/speedometer.quickbankcode.in.jpg" alt="GPS Speedometer"></div>
                     <div class="description">
-                        <div class="projects_heading">
-                            <h2>GPS Speedometer</h2>
-                        </div>
+                        <div class="projects_heading"><h2>GPS Speedometer</h2></div>
                         <p>A browser-based tool that reads the device's live GPS signal and displays the real-time running speed of a vehicle. Zero installation &mdash; built entirely in JavaScript using the Geolocation API.</p>
-                        <div class="projects_heading">
-                            <h2>Tech Stack</h2>
-                        </div>
+                        <div class="projects_heading"><h2>Tech Stack</h2></div>
                         <div class="pro_lang">
                             <ul>
-                                <li>JavaScript</li>
-                                <li>Geolocation API</li>
-                                <li>HTML / CSS</li>
-                                <li>jQuery</li>
-                                <li>Cloudflare CDN</li>
+                                <li>JavaScript</li><li>Geolocation API</li><li>HTML / CSS</li><li>jQuery</li><li>Cloudflare CDN</li>
                             </ul>
                         </div>
                         <div class="buttons">
-                            <a href="https://speedometer.quickbankcode.in/" target="_blank" rel="noopener">
-                                <button><i class='fa fa-eye'></i>Live Demo</button>
-                            </a>
+                            <a href="https://speedometer.quickbankcode.in/" target="_blank" rel="noopener"><button><i class='fa fa-eye'></i>Live Demo</button></a>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
 
+        <!-- CERTIFICATES -->
         <div id="Certificates">
-            <div class="heading">
-                <h2>Certificates</h2>
-            </div>
-            <div class="certficates">
-                <div class="projects_row">
-                    <div class="card">
-                        <div class="img">
-                            <img src="/images/certficates/TEC Certficate.jpg" alt="Technical Education Certificate">
-                        </div>
-                        <div class="description">
-                            <div class="projects_heading">
-                                <h2>Technical Education Certificate</h2>
-                            </div>
-                            <p>Recognition for participation and performance in a technical education program.</p>
-                        </div>
+            <div class="heading"><h2>Certificates</h2></div>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-thumb">
+                        <img src="/images/certficates/TEC Certficate.jpg" alt="Technical Education Certificate">
                     </div>
-                    <div class="card">
-                        <div class="img">
-                            <img src="/images/certficates/Avishkar Certficate.jpg" alt="Avishkar Certificate">
-                        </div>
-                        <div class="description">
-                            <div class="projects_heading">
-                                <h2>Avishkar &mdash; Research &amp; Innovation</h2>
-                            </div>
-                            <p>Certificate of participation in Avishkar, a state-level research and innovation initiative.</p>
-                        </div>
+                    <div class="cert-info">
+                        <h3>Technical Education Certificate</h3>
+                        <p>Click to view full certificate</p>
                     </div>
-                    <div class="card">
-                        <div class="img">
-                            <img src="/images/certficates/MEGA CAREER AWARENESS.jpg" alt="Mega Career Awareness">
-                        </div>
-                        <div class="description">
-                            <div class="projects_heading">
-                                <h2>Mega Career Awareness</h2>
-                            </div>
-                            <p>Certificate for participation in a career awareness and skill development program.</p>
-                        </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-thumb">
+                        <img src="/images/certficates/Avishkar Certficate.jpg" alt="Avishkar Certificate">
+                    </div>
+                    <div class="cert-info">
+                        <h3>Avishkar &mdash; Research &amp; Innovation</h3>
+                        <p>Click to view full certificate</p>
+                    </div>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-thumb">
+                        <img src="/images/certficates/MEGA CAREER AWARENESS.jpg" alt="Mega Career Awareness">
+                    </div>
+                    <div class="cert-info">
+                        <h3>Mega Career Awareness</h3>
+                        <p>Click to view full certificate</p>
                     </div>
                 </div>
             </div>
         </div>
 
+        <!-- GITHUB STATS -->
         <div id="GithubStats">
-            <div class="heading">
-                <h2>Github Stats</h2>
-            </div>
+            <div class="heading"><h2>Github Stats</h2></div>
             <div class="gitstat_row">
                 <img alt="Github Stats" src="https://github-readme-stats.vercel.app/api?username=vishalbaste&amp;show_icons=true&amp;count_private=true&amp;theme=solarized-light">
-                <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vishalbaste&amp;&amp;theme=solarized-light" alt="Vishal Baste">
+                <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vishalbaste&amp;theme=solarized-light" alt="Vishal Baste">
             </div>
         </div>
 
+        <!-- CONTACT -->
         <div id="Contact">
-            <div class="heading">
-                <h2>Contact</h2>
-            </div>
+            <div class="heading"><h2>Contact</h2></div>
             <div class="contact_row">
                 <div class="contact_details">
-                    <h2 style="margin-bottom: 15px;">Let's Connect</h2>
-                    <p style="font-size: 17px; margin-bottom: 20px;">Open to conversations about full-stack engineering, cloud, DevOps, and interesting product opportunities. Feel free to reach out &mdash; I'll get back within a day.</p>
-                    <p style="margin: 12px 0;"><i class="fa fa-envelope" style="width: 25px; color: #4070f4;"></i> <a href="mailto:vishalbaste149@gmail.com" style="color: inherit; text-decoration: none;">vishalbaste149@gmail.com</a></p>
-                    <p style="margin: 12px 0;"><i class="fa fa-phone" style="width: 25px; color: #4070f4;"></i> <a href="tel:+919823378269" style="color: inherit; text-decoration: none;">+91 98233 78269</a></p>
-                    <p style="margin: 12px 0;"><i class="fa fa-map-marker-alt" style="width: 25px; color: #4070f4;"></i> Maharashtra, India (Open to Relocation)</p>
-                    <p style="margin: 12px 0;"><i class="fab fa-linkedin" style="width: 25px; color: #4070f4;"></i> <a href="https://www.linkedin.com/in/vishal-baste" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">linkedin.com/in/vishal-baste</a></p>
-                    <p style="margin: 12px 0;"><i class="fab fa-github" style="width: 25px; color: #4070f4;"></i> <a href="https://github.com/vishalbaste" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">github.com/vishalbaste</a></p>
+                    <h3>Let's Connect</h3>
+                    <p class="lead">Open to conversations about full-stack engineering, cloud, DevOps, and interesting product opportunities. Feel free to reach out &mdash; I'll get back within a day.</p>
+
+                    <div class="info-row">
+                        <div class="icon-box"><i class="fa fa-envelope"></i></div>
+                        <div class="info-text"><a href="mailto:vishalbaste149@gmail.com">vishalbaste149@gmail.com</a></div>
+                    </div>
+                    <div class="info-row">
+                        <div class="icon-box"><i class="fa fa-phone"></i></div>
+                        <div class="info-text"><a href="tel:+919823378269">+91 98233 78269</a></div>
+                    </div>
+                    <div class="info-row">
+                        <div class="icon-box"><i class="fa fa-map-marker-alt"></i></div>
+                        <div class="info-text">Maharashtra, India &nbsp;<em style="color: var(--muted); font-size: 13px;">(Open to Relocation)</em></div>
+                    </div>
+                    <div class="info-row">
+                        <div class="icon-box"><i class="fab fa-linkedin"></i></div>
+                        <div class="info-text"><a href="https://www.linkedin.com/in/vishal-baste" target="_blank" rel="noopener">linkedin.com/in/vishal-baste</a></div>
+                    </div>
+                    <div class="info-row">
+                        <div class="icon-box"><i class="fab fa-github"></i></div>
+                        <div class="info-text"><a href="https://github.com/vishalbaste" target="_blank" rel="noopener">github.com/vishalbaste</a></div>
+                    </div>
                 </div>
+
                 <div class="contact_form">
                     <p>Get in touch with me and send me a message today!</p>
                     <form action="#" id="contactForm">
@@ -541,26 +475,31 @@
             </div>
         </div>
     </main>
+
+    <!-- Certificate Lightbox -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <span class="close" aria-label="Close">&times;</span>
+        <img id="lightbox-img" src="" alt="Certificate">
+        <p id="lightbox-caption" class="caption"></p>
+    </div>
+
     <footer>
-        <div class="footernav">
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
+        <div class="footernav"><div></div><div></div><div></div></div>
         <div class="footerbar">
             <div class="container">
                 <div class="copyright-text">
-                    &copy; <a href="/" target="_blank" rel="nofollow noopener">Vishal Baste</a>&nbsp;|&nbsp;Copyright <script>document.write(new Date().getFullYear());</script>, All Rights Reserved.<br> Made with <span style="color:red;" class="tie-icon-heart">&hearts;</span> in India.
+                    &copy; <a href="/" target="_blank" rel="nofollow noopener">Vishal Baste</a>&nbsp;|&nbsp;Copyright <script>document.write(new Date().getFullYear());</script>, All Rights Reserved.<br>Made with <span style="color:red;" class="tie-icon-heart">&hearts;</span> in India.
                 </div>
             </div>
         </div>
     </footer>
+
     <script defer src="/assets/lib/validate.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="/assets/js/config.js"></script>
     <script defer src="/assets/js/app.js"></script>
     <script defer src="/assets/js/darkmode.js"></script>
     <script defer src="/assets/js/contact.js"></script>
+    <script defer src="/assets/js/lightbox.js"></script>
 </body>
 </html>
-
