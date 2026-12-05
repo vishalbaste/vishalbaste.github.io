@@ -37,7 +37,7 @@ try
                     format:
                     {
                         pattern: "^[0-9]{10}$",
-                        message: "^ Email must be exactly 10 digits and contain only numbers"
+                        message: "^ Phone number must be exactly 10 digits and contain only numbers"
                     }
                 },
                 msg:
