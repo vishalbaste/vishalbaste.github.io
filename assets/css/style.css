@@ -311,7 +311,7 @@ div#About .about_row
     margin-top: 20px;
     flex-wrap: wrap;
 }
-div#About .profileImg>img
+div#About .profileImg img
 {
     box-shadow: 0 5px 10px rgba(0, 0, 0, .5);
     border: 2px solid #444;
@@ -325,7 +325,7 @@ div#About .profileImg
     min-width: 400px;
     text-align: center;
 }
-div#About .profileImg>img:hover
+div#About .profileImg img:hover
 {
     box-shadow: none;
     transform: scale(1.1);
