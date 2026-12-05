@@ -1,1 +1,4 @@
 resume-private/
+# Personal documents dropped into the site folder must never be published
+assets/pdf/*
+!assets/pdf/Vishal_baste_resume.pdf
